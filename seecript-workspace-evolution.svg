@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="498" viewBox="0 0 960 498" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Seecript：从四轨时间线到结构画布</title>
+  <desc id="desc">v1 四轨工作台将内容、节奏、字幕和包装分开编辑。v2 本地开发版以段落组织素材槽，支持拖动重排、换素材和点击连线选转场。界面为示意，并非实机截图。</desc>
+  <rect x=".5" y=".5" width="959" height="497" rx="18" fill="#f9f8fd" stroke="#e1dcef"/>
+  <path d="M760 28h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 42h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 56h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 70h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 84h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 98h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1" fill="none" stroke="#e0d8f3" stroke-width="2" stroke-linecap="round"/>
+  <g font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', system-ui, sans-serif" fill="#19213a">
+    <text x="34" y="37" fill="#5843aa" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1.9">SEECRIPT  /  01  WORKSPACE</text>
+    <text x="32" y="80" font-size="35" font-weight="700">从四轨时间线到结构画布</text>
+    <text x="34" y="110" fill="#515a72" font-size="20">编辑的重心，从分轨调参数转向直接摆放素材、调整段落。</text>
+
+    <rect x="32" y="135" width="395" height="305" rx="14" fill="#fff" stroke="#dce0ec"/>
+    <rect x="474" y="135" width="454" height="305" rx="14" fill="#fff" stroke="#cfc5ec"/>
+    <path d="M427 288h47" fill="none" stroke="#b3a7db" stroke-width="1.5"/>
+    <circle cx="450.5" cy="288" r="15.5" fill="#ece7fb" stroke="#ded6f3"/>
+    <path d="M443.5 288h13m-5-5 5 5-5 5" fill="none" stroke="#5843aa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="49" y="150" width="116" height="28" rx="7" fill="#eff0f6"/>
+    <text x="107" y="170" text-anchor="middle" fill="#4d566e" font-size="16" font-weight="700">v1 · 四轨版</text>
+    <text x="49" y="208" font-size="24" font-weight="700">按轨道编辑</text>
+    <rect x="49" y="226" width="361" height="165" rx="9" fill="#f8f9fd" stroke="#e4e6f0"/>
+    <path d="M49 255h361m-361 32h361m-361 32h361m-361 32h361M124 227v163m90-163v163m90-163v163m90-163v163" fill="none" stroke="#e4e6f0"/>
+    <g fill="#515a72" font-size="14">
+      <text x="130" y="246">0:00</text><text x="220" y="246">0:04</text><text x="310" y="246">0:08</text>
+    </g>
+    <g fill="#3f4961" font-size="16">
+      <text x="61" y="277">内容轨</text><text x="61" y="309">节奏轨</text><text x="61" y="341">字幕轨</text><text x="61" y="374">包装轨</text>
+    </g>
+    <rect x="132" y="262" width="72" height="18" rx="4" fill="#b4c9eb"/><rect x="208" y="262" width="102" height="18" rx="4" fill="#c9bbea"/><rect x="314" y="262" width="82" height="18" rx="4" fill="#b4d7db"/>
+    <path d="M140 275l7-6 5 4 6-4 7 6m53 0 7-6 5 4 6-4 7 6m81 0 7-6 5 4 6-4 7 6" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="132" y="295" width="264" height="17" rx="4" fill="#e6eafa"/>
+    <path d="M140 304l11-2 7 4 5-8 7 10 7-5 10 1 8-4 8 5 9-3 9 3 8-5 6 7 8-8 6 5 10-2 9 4 9-3 7 1 7-5 7 9 8-10 7 6 7-3 9 4 8-3 8 1 8-3 8 3 9-2 8 1 10-2 8 2" fill="none" stroke="#7788b1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="135" y="326" width="58" height="18" rx="4" fill="#dfd6f3"/><rect x="205" y="326" width="84" height="18" rx="4" fill="#dfd6f3"/><rect x="308" y="326" width="71" height="18" rx="4" fill="#dfd6f3"/>
+    <path d="M144 335h39m31 0h66m37 0h53" fill="none" stroke="#9b8dbd" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="132" y="360" width="80" height="17" rx="4" fill="#d1e9e4"/><rect x="281" y="360" width="115" height="17" rx="4" fill="#d1e9e4"/>
+    <path d="M254 251v133" fill="none" stroke="#6753b4" stroke-width="1.5"/><path d="M250 250h8l-4 6z" fill="#6753b4"/>
+    <text x="49" y="420" fill="#515a72" font-size="17">自动匹配素材，主要用对话改片</text>
+
+    <rect x="492" y="150" width="167" height="28" rx="7" fill="#eee9fa"/>
+    <text x="575.5" y="170" text-anchor="middle" fill="#5642a2" font-size="16" font-weight="700">v2 · 本地开发版</text>
+    <text x="492" y="208" font-size="24" font-weight="700">按段落直接编辑</text>
+    <rect x="492" y="226" width="418" height="165" rx="9" fill="#f8f7fd" stroke="#e5e1f0"/>
+    <rect x="493" y="255" width="416" height="135" rx="8" fill="#f4f2fb"/>
+    <path d="M502 263h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1 M502 383h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1m28 0h.1" fill="none" stroke="#d9d1ed" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M493 254h416" fill="none" stroke="#e5e1f0"/>
+    <path d="m506 239 4 4 4-4" fill="none" stroke="#6c6290" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="522" y="246" fill="#5c5477" font-size="14">轨道可折叠</text>
+    <rect x="624" y="236" width="76" height="7" rx="3.5" fill="#d9cef1"/><rect x="704" y="236" width="40" height="7" rx="3.5" fill="#d6e8e8"/><rect x="748" y="236" width="76" height="7" rx="3.5" fill="#e0d7f2"/>
+    <path d="M612 326h29m111 0h29" fill="none" stroke="#9888c9" stroke-width="1.7"/>
+    <g fill="#eee8fc" stroke="#aa9dd3"><circle cx="626.5" cy="326" r="8.5"/><circle cx="766.5" cy="326" r="8.5"/></g>
+    <path d="m625 322.5 3.5 3.5-3.5 3.5m140-7 3.5 3.5-3.5 3.5" fill="none" stroke="#5744a7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="501" y="268" width="111" height="111" rx="8" fill="#fff" stroke="#b9c6e5"/>
+    <rect x="641" y="268" width="111" height="111" rx="8" fill="#fff" stroke="#a18dd7" stroke-width="1.6"/>
+    <rect x="781" y="268" width="111" height="111" rx="8" fill="#fff" stroke="#b6d8d2"/>
+    <g fill="#303d5b" font-size="16" font-weight="700">
+      <text x="510" y="292">段落 A</text><text x="650" y="292">段落 B</text><text x="790" y="292">段落 C</text>
+    </g>
+    <rect x="508" y="302" width="97" height="48" fill="#dbe7fc"/>
+    <circle cx="582" cy="315" r="6.5" fill="#fff2cc"/>
+    <path d="M508 345l25-29 16 17 12-9 31 26h-84z" fill="#adc4ea"/>
+    <path d="M508 349l22-18 12 6 6-3 13 7 18-10 26 18v1h-97z" fill="#7d9dcd"/>
+    <rect x="648" y="302" width="97" height="48" rx="5" fill="#f5f0fe" stroke="#a38dd8" stroke-dasharray="4 3"/>
+    <path d="M656 326h9m-4.5-4.5v9" fill="none" stroke="#6953b2" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="672" y="332" fill="#5843a2" font-size="16">素材槽</text>
+    <rect x="788" y="302" width="97" height="48" fill="#ddf0ed"/>
+    <circle cx="865" cy="314" r="6.5" fill="#fff2cc"/>
+    <path d="M788 345c20-7 34-21 49-18 17 3 26 5 48-3v26h-97z" fill="#a4d4c9"/>
+    <path d="M788 348c16-5 24-3 36-1 24 2 37-15 61-14v17h-97z" fill="#70b1a8"/>
+    <g fill="none" stroke-linecap="round" stroke-width="3">
+      <path d="M513 360h58m-58 8h37m103-8h58m-58 8h37" stroke="#c8bbea"/><path d="M793 360h58m-58 8h37" stroke="#acd2cb"/>
+    </g>
+    <text x="492" y="420" fill="#4d456a" font-size="17">拖段落重排 · 拖素材换槽 · 点连线选转场</text>
+
+    <path d="M34 457h892" fill="none" stroke="#e2e1ec"/>
+    <text x="34" y="480" fill="#5b6277" font-size="16">界面示意 · 依据 v1 PRD 与 v2 本地实现绘制</text>
+  </g>
+</svg>

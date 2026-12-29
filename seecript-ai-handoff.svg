@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="374" viewBox="0 0 960 374" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Seecript：AI 给初稿，创作者定稿</title>
+  <desc id="desc">v1 的内容轨可由 AI 一键生成并写入方案。v2 本地开发版先确认参考结构，再生成 AI 初稿，创作者拖改并定稿后从工作台出片；空素材槽不会阻挡出片。</desc>
+  <rect x=".5" y=".5" width="959" height="373" rx="18" fill="#f9f8fd" stroke="#e1dcef"/>
+  <path d="M760 28h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 42h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 56h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 70h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 84h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1 M760 98h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1m14 0h.1" fill="none" stroke="#e0d8f3" stroke-width="2" stroke-linecap="round"/>
+  <g font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', system-ui, sans-serif" fill="#19213a">
+    <text x="34" y="37" fill="#5843aa" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1.9">SEECRIPT  /  02  AI HANDOFF</text>
+    <text x="32" y="80" font-size="35" font-weight="700">AI 给初稿，创作者定稿</text>
+    <text x="34" y="110" fill="#515a72" font-size="20">从一键写入方案，到先编辑、后确认。</text>
+
+    <rect x="32" y="130" width="896" height="60" rx="11" fill="#f1f2f7" stroke="#e2e4ed"/>
+    <rect x="47" y="145" width="45" height="30" rx="7" fill="#e5e7f0"/>
+    <text x="69.5" y="166" text-anchor="middle" fill="#4f5870" font-size="17" font-weight="700">v1</text>
+    <text x="111" y="167" fill="#384259" font-size="22" font-weight="700">一键生成内容轨</text>
+    <path d="M292 160h46m-6-4 6 4-6 4" fill="none" stroke="#7e859b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="355" y="167" fill="#384259" font-size="22">AI 产物直接写入方案</text>
+    <text x="911" y="166" text-anchor="end" fill="#5b6276" font-size="16">以内容轨为例</text>
+
+    <rect x="32" y="210" width="58" height="32" rx="8" fill="#ede7fd"/>
+    <text x="61" y="232" text-anchor="middle" fill="#5843aa" font-size="17" font-weight="700">v2</text>
+    <text x="61" y="263" text-anchor="middle" fill="#5c5774" font-size="14">开发版</text>
+    <path d="M299 253h20m-5-4 5 4-5 4 M522 253h20m-5-4 5 4-5 4 M766 253h20m-5-4 5 4-5 4" fill="none" stroke="#7e859b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g>
+      <rect x="109" y="209" width="182" height="88" rx="12" fill="#fff" stroke="#dadeeb"/>
+      <text x="124" y="235" fill="#515a72" font-size="16">创作者</text>
+      <text x="124" y="270" font-size="23" font-weight="700">确认参考结构</text>
+    </g>
+    <g>
+      <rect x="327" y="209" width="187" height="88" rx="12" fill="#f2edff" stroke="#d7ccf4"/>
+      <text x="343" y="235" fill="#5843aa" font-size="16" font-weight="700">AI</text>
+      <text x="343" y="270" fill="#382a73" font-size="23" font-weight="700">生成初稿</text>
+    </g>
+    <g>
+      <rect x="550" y="209" width="208" height="88" rx="12" fill="#eef9f5" stroke="#a6d4c6" stroke-width="1.4"/>
+      <text x="566" y="235" fill="#0d6654" font-size="16" font-weight="700">创作者</text>
+      <text x="566" y="270" fill="#154f43" font-size="23" font-weight="700">拖改并定稿</text>
+      <circle cx="732" cy="232" r="11" fill="#d5eee5"/><path d="m727.5 232 3 3 5.5-6" fill="none" stroke="#127560" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/>
+    </g>
+    <g>
+      <rect x="794" y="209" width="134" height="88" rx="12" fill="#fff" stroke="#dadeeb"/>
+      <text x="810" y="235" fill="#515a72" font-size="16">工作台</text>
+      <text x="810" y="270" font-size="23" font-weight="700">出片</text>
+    </g>
+
+    <path d="M34 316h892" fill="none" stroke="#e1e3ec"/>
+    <rect x="34" y="332" width="20" height="16" rx="4" fill="none" stroke="#725caf" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="65" y="347" fill="#455069" font-size="19">空素材槽可以保留，不必为了出片强制补满。</text>
+  </g>
+</svg>

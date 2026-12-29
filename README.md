@@ -6,6 +6,26 @@
 
 ## 主打项目 · Seecript
 
-把参考视频拆成可复用的结构，再用创作者自己的素材重组。
+把参考视频拆成可复用的叙事结构，再用创作者自己的素材重组。
 
-[查看项目](https://github.com/huudage/Seecript) · [v2 设计说明](https://github.com/huudage/Seecript/blob/main/docs/PRD-v2.md)
+[项目仓库](https://github.com/huudage/Seecript) · [v2 设计说明](https://github.com/huudage/Seecript/blob/main/docs/PRD-v2.md)
+
+**迭代时间线**
+
+- **2026.05** · 原型验证：跑通从参考视频拆解到重组出片的流程
+- **2026.06** · 四轨工作台：按内容、节奏、字幕和包装组织编辑
+- **2026.09** · 启动 v2 开发：改用结构画布，AI 初稿由创作者定稿
+
+*下图为交互示意，不是实机截图；v2 展示的是开发版本。*
+
+### 01 · 四轨时间线 → 结构画布
+
+在画布上拖动段落重排，替换素材，点击连线设置转场。时间轴仍可展开。
+
+![v1 四轨工作台与 v2 段落画布对照，画布上的素材槽可以换素材，连线可以设置转场](./seecript-workspace-evolution.svg)
+
+### 02 · AI 给初稿，创作者定稿
+
+以内容轨为例：v1 生成后直接写入方案；v2 先给初稿，由创作者拖改、定稿后再出片，素材槽不必补满。
+
+![v1 内容轨自动写入方案，v2 先确认参考结构，再由 AI 起草、创作者定稿](./seecript-ai-handoff.svg)
